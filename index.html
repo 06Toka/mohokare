@@ -4,7 +4,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mohokare Guest House – Business Stays in Maseru</title>
-    <meta name="description" content="Professional business accommodation in Maseru, Lesotho. Fast self check-in, high-speed Wi-Fi, conference rooms, and trusted partner network.">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <style>
@@ -18,114 +17,140 @@
             --success: #48bb78;
             --error: #f56565;
         }
-        *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
-        body { font-family:'Inter',sans-serif; color:var(--dark); background:var(--light); line-height:1.6; -webkit-tap-highlight-color:transparent; }
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body { font-family:'Inter',sans-serif; color:var(--dark); background:var(--light); line-height:1.6; }
         h1,h2,h3 { font-family:'Playfair Display',serif; color:var(--primary); }
         img { max-width:100%; height:auto; display:block; }
         a { text-decoration:none; color:inherit; }
-        .container { width:90%; max-width:1200px; margin:auto; padding:0 1rem; }
-        header { 
-            background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1542744095-291d1f67b221?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80') center/cover no-repeat fixed; 
-            color:#fff; min-height:100vh; display:flex; align-items:center; position:relative;
-        }
+        .container { width:90%; max-width:1200px; margin:auto; }
+        header { background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1542744095-291d1f67b221?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80') center/cover no-repeat; color:#fff; padding:2rem 0; position:relative; }
         .hero-video { position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; z-index:-1; opacity:0.7; }
-        .logo { font-size:1.9rem; font-weight:700; }
-        nav { display:flex; justify-content:space-between; align-items:center; width:100%; position:relative; z-index:10; padding:1rem 0; }
+        .logo { font-size:1.8rem; font-weight:700; }
+        nav { display:flex; justify-content:space-between; align-items:center; }
         .nav-links { display:flex; gap:1.5rem; list-style:none; }
-        .nav-links a { color:#fff; font-weight:600; font-size:0.95rem; padding:0.5rem 0; transition:0.3s; }
+        .nav-links a { color:#fff; font-weight:600; transition:0.3s; }
         .nav-links a:hover { color:var(--secondary); }
-        .mobile-menu { display:none; cursor:pointer; font-size:1.9rem; color:#fff; }
-        .hero { text-align:center; max-width:800px; margin:auto; padding:6rem 1rem 4rem; }
-        .hero h1 { font-size:2.7rem; margin-bottom:1rem; }
-        .hero p { font-size:1.18rem; margin-bottom:2rem; opacity:0.95; max-width:700px; margin-left:auto; margin-right:auto; }
-        .btn { display:inline-block; background:var(--primary); color:#fff; padding:0.95rem 2rem; border-radius:8px; font-weight:600; cursor:pointer; transition:all 0.3s; min-width:160px; text-align:center; border:none; font-size:1rem; }
-        .btn:hover { background:var(--accent); transform:translateY(-3px); box-shadow:0 8px 20px rgba(0,0,0,0.2); }
+        .mobile-menu { display:none; cursor:pointer; font-size:1.5rem; }
+        .hero { text-align:center; padding:5rem 0; }
+        .hero h1 { font-size:2.8rem; margin-bottom:1rem; }
+        .hero p { font-size:1.2rem; max-width:700px; margin:auto; }
+        .btn { display:inline-block; background:var(--primary); color:#fff; padding:0.8rem 1.8rem; border-radius:8px; margin-top:1rem; transition:0.3s; font-weight:600; cursor:pointer; }
+        .btn:hover { background:var(--accent); transform:translateY(-3px); }
         .btn-outline { background:transparent; border:2px solid #fff; }
         .btn-outline:hover { background:#fff; color:var(--primary); }
-        section { padding:4.5rem 0; }
+        section { padding:4rem 0; }
         .section-title { text-align:center; margin-bottom:2.5rem; font-size:2.2rem; }
         .grid { display:grid; gap:2rem; }
         .card { background:#fff; border-radius:12px; overflow:hidden; box-shadow:0 4px 15px rgba(0,0,0,0.08); transition:0.3s; }
         .card:hover { transform:translateY(-8px); box-shadow:0 12px 25px rgba(0,0,0,0.12); }
-        .card img { height:200px; object-fit:cover; width:100%; }
-        .card-body { padding:1.6rem; }
+        .card img { height:200px; object-fit:cover; }
+        .card-body { padding:1.5rem; }
         .card-title { font-size:1.4rem; margin-bottom:0.5rem; color:var(--primary); }
-        .service-item { display:flex; align-items:center; gap:1.2rem; padding:1.2rem 0; border-bottom:1px solid #e2e8f0; }
+        .features { background:#fff; }
+        .feature-icon { font-size:2.5rem; color:var(--primary); margin-bottom:1rem; }
+        .checkin-flow { background:var(--light); }
+        .step { text-align:center; padding:1.5rem; }
+        .step-number { display:inline-block; width:40px; height:40px; background:var(--primary); color:#fff; border-radius:50%; font-weight:700; line-height:40px; margin-bottom:1rem; }
+        .services { background:#f7fafc; }
+        .service-item { display:flex; align-items:center; gap:1rem; padding:1rem; border-bottom:1px solid #e2e8f0; }
         .service-item:last-child { border-bottom:none; }
-        .service-img { width:80px; height:80px; object-fit:cover; border-radius:8px; flex-shrink:0; }
-        .booking-form { background:#fff; padding:2.2rem; border-radius:12px; box-shadow:0 4px 20px rgba(0,0,0,0.1); }
-        .form-group { margin-bottom:1.3rem; }
-        .form-group label { display:block; margin-bottom:0.5rem; font-weight:600; font-size:0.95rem; }
-        .form-group input, .form-group select, .form-group textarea { width:100%; padding:0.95rem; border:1px solid #cbd5e0; border-radius:8px; font-size:1rem; }
-        .chat-assistant { position:fixed; bottom:20px; right:20px; background:var(--primary); color:#fff; width:62px; height:62px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:1.9rem; cursor:pointer; box-shadow:0 6px 20px rgba(0,0,0,0.3); z-index:1000; transition:0.3s; }
-        .chat-assistant:hover { background:var(--secondary); transform:scale(1.1); }
-        footer { background:var(--dark); color:#fff; padding:4rem 0 2rem; text-align:center; }
-        .footer-links { display:flex; justify-content:center; gap:1.5rem; margin:1.5rem 0; flex-wrap:wrap; font-size:0.95rem; }
+        .service-img { width:80px; height:80px; object-fit:cover; border-radius:8px; }
+        .partnerships { background:linear-gradient(135deg, #2c5282, #1a3c6b); color:#fff; }
+        .partner-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(150px,1fr)); gap:1.5rem; }
+        .partner-logo { background:rgba(255,255,255,0.1); padding:1rem; border-radius:12px; text-align:center; font-weight:600; }
+        .booking-form { background:#fff; padding:2rem; border-radius:12px; box-shadow:0 4px 15px rgba(0,0,0,0.1); max-width:600px; margin:auto; }
+        .form-group { margin-bottom:1rem; }
+        .form-group label { display:block; margin-bottom:0.5rem; font-weight:600; }
+        .form-group input, .form-group select, .form-group textarea { width:100%; padding:0.8rem; border:1px solid #cbd5e0; border-radius:8px; }
+        .offpeak { background:#edf2f7; }
+        .package-card { background:#fff; padding:2rem; border-radius:12px; text-align:center; }
+        .package-price { font-size:2rem; font-weight:700; color:var(--primary); margin:1rem 0; }
+        .chat-assistant { position:fixed; bottom:20px; right:20px; background:var(--primary); color:#fff; width:60px; height:60px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:1.8rem; cursor:pointer; box-shadow:0 4px 15px rgba(0,0,0,0.2); z-index:1000; }
+        .chat-assistant:hover { background:var(--secondary); }
+        footer { background:var(--dark); color:#fff; padding:3rem 0; text-align:center; }
+        .footer-links { display:flex; justify-content:center; gap:2rem; margin:1.5rem 0; flex-wrap:wrap; }
+        .footer-links a { color:#cbd5e0; transition:0.3s; }
+        .footer-links a:hover { color:var(--secondary); }
 
-        /* Check-in Section */
-        .checkin-section { background: linear-gradient(135deg, #1a3c6b, #2c5282); color: #fff; padding:5rem 0; }
-        .checkin-container { display:flex; flex-direction:column; align-items:center; }
-        .checkin-tabs { display:flex; margin-bottom:2rem; border-radius:8px; overflow:hidden; width:100%; max-width:600px; }
-        .checkin-tab { padding:1.1rem 1.5rem; background:rgba(255,255,255,0.1); cursor:pointer; transition:0.3s; flex:1; text-align:center; font-size:0.95rem; }
-        .checkin-tab.active { background:var(--secondary); color:var(--primary); font-weight:600; }
-        .checkin-content { width:100%; max-width:600px; }
-        .checkin-form { background:rgba(255,255,255,0.1); padding:2.2rem; border-radius:12px; backdrop-filter:blur(5px); }
-        .status-step { display:flex; align-items:flex-start; gap:1rem; margin-bottom:1.8rem; }
-        .status-icon { width:46px; height:46px; border-radius:50%; background:rgba(255,255,255,0.2); display:flex; align-items:center; justify-content:center; flex-shrink:0; font-size:1.1rem; }
-        .status-icon.completed { background:var(--success); }
-        .status-icon.active { background:var(--secondary); color:var(--primary); }
-        .digital-key { text-align:center; margin-top:2rem; }
-        .key-code { font-size:2.3rem; letter-spacing:6px; background:rgba(255,255,255,0.15); padding:1.3rem; border-radius:12px; margin:1.5rem 0; font-weight:700; }
+        /* Check-in Section Styles */
+        .checkin-section { background: linear-gradient(135deg, #1a3c6b, #2c5282); color: #fff; }
+        .checkin-container { display: flex; flex-direction: column; align-items: center; }
+        .checkin-tabs { display: flex; margin-bottom: 2rem; border-radius: 8px; overflow: hidden; }
+        .checkin-tab { padding: 1rem 2rem; background: rgba(255,255,255,0.1); cursor: pointer; transition: 0.3s; }
+        .checkin-tab.active { background: var(--secondary); color: var(--primary); font-weight: 600; }
+        .checkin-content { width: 100%; max-width: 600px; }
+        .checkin-form { background: rgba(255,255,255,0.1); padding: 2rem; border-radius: 12px; }
+        .checkin-status { display: none; text-align: center; }
+        .status-step { display: flex; align-items: center; margin-bottom: 1.5rem; }
+        .status-icon { width: 40px; height: 40px; border-radius: 50%; background: rgba(255,255,255,0.2); display: flex; align-items: center; justify-content: center; margin-right: 1rem; }
+        .status-icon.completed { background: var(--success); }
+        .status-icon.active { background: var(--secondary); color: var(--primary); }
+        .status-text { flex: 1; text-align: left; }
+        .digital-key { display: none; text-align: center; margin-top: 2rem; }
+        .key-code { font-size: 2.5rem; font-weight: 700; letter-spacing: 5px; background: rgba(255,255,255,0.1); padding: 1rem; border-radius: 8px; margin: 1rem 0; }
+        .key-instructions { text-align: left; margin-top: 1.5rem; }
+        .key-instruction { margin-bottom: 0.5rem; display: flex; align-items: center; }
+        .key-instruction i { margin-right: 0.5rem; color: var(--secondary); }
 
-        /* Partners */
-        .partner-categories { display:flex; justify-content:center; gap:0.8rem; margin-bottom:2rem; flex-wrap:wrap; }
-        .partner-category { padding:0.8rem 1.4rem; background:#fff; border-radius:30px; cursor:pointer; font-size:0.9rem; border:1px solid #e2e8f0; transition:0.3s; }
-        .partner-category.active { background:var(--primary); color:#fff; }
-        .partner-cards { display:grid; grid-template-columns:repeat(auto-fill,minmax(290px,1fr)); gap:2rem; }
-        .partner-card img { height:180px; object-fit:cover; }
+        /* Partners Section */
+        .partners-section { background: var(--light); }
+        .partner-categories { display: flex; justify-content: center; gap: 1rem; margin-bottom: 2rem; flex-wrap: wrap; }
+        .partner-category { padding: 0.5rem 1.5rem; background: #fff; border-radius: 25px; cursor: pointer; transition: 0.3s; border: 1px solid #e2e8f0; }
+        .partner-category.active { background: var(--primary); color: #fff; }
+        .partner-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 2rem; }
+        .partner-card { background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.08); transition: 0.3s; }
+        .partner-card:hover { transform: translateY(-5px); box-shadow: 0 8px 20px rgba(0,0,0,0.12); }
+        .partner-card img { height: 180px; object-fit: cover; width: 100%; }
+        .partner-card-body { padding: 1.5rem; }
+        .partner-benefits { margin-top: 1rem; }
+        .partner-benefit { display: flex; align-items: center; margin-bottom: 0.5rem; }
+        .partner-benefit i { color: var(--success); margin-right: 0.5rem; }
+        .partner-contact { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid #e2e8f0; }
+        .partner-contact a { color: var(--primary); font-weight: 600; }
 
-        /* Contact */
-        .contact-container { display:grid; grid-template-columns:1fr; gap:3rem; }
-        .contact-info { display:flex; flex-direction:column; gap:1.8rem; }
-        .contact-item { display:flex; gap:1.2rem; align-items:flex-start; }
-        .contact-icon { width:52px; height:52px; background:var(--primary); color:#fff; border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0; font-size:1.3rem; }
-        .map-container { height:340px; border-radius:12px; overflow:hidden; margin-top:2rem; box-shadow:0 4px 15px rgba(0,0,0,0.1); }
+        /* Contact Section */
+        .contact-section { background: #fff; }
+        .contact-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem; }
+        .contact-info { display: flex; flex-direction: column; gap: 1.5rem; }
+        .contact-item { display: flex; align-items: flex-start; gap: 1rem; }
+        .contact-icon { width: 50px; height: 50px; background: var(--primary); color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; }
+        .contact-details h3 { margin-bottom: 0.5rem; }
+        .contact-form { background: #f7fafc; padding: 2rem; border-radius: 12px; }
+        .map-container { border-radius: 12px; overflow: hidden; height: 300px; margin-top: 2rem; }
+        .map-container iframe { width: 100%; height: 100%; border: none; }
 
-        /* Modal & Toast */
-        .payment-modal { display:none; position:fixed; z-index:2000; left:0; top:0; width:100%; height:100%; background:rgba(0,0,0,0.75); padding:1rem; overflow:auto; }
-        .modal-content { background:#fff; margin:10% auto; padding:2.2rem; border-radius:12px; width:95%; max-width:500px; text-align:center; }
-        .close { float:right; font-size:2rem; cursor:pointer; color:#aaa; }
+        /* Modals */
+        .payment-modal { display:none; position:fixed; z-index:2000; left:0; top:0; width:100%; height:100%; background:rgba(0,0,0,0.5); overflow:auto; }
+        .modal-content { background:#fff; margin:5% auto; padding:2rem; border-radius:12px; width:90%; max-width:500px; text-align:center; }
+        .close { color:#aaa; float:right; font-size:28px; font-weight:bold; cursor:pointer; }
         .close:hover { color:var(--dark); }
-        .toast { position:fixed; bottom:90px; left:50%; transform:translateX(-50%); background:var(--success); color:#fff; padding:1rem 2rem; border-radius:50px; z-index:3000; font-size:0.95rem; box-shadow:0 6px 20px rgba(0,0,0,0.25); opacity:0; transition:opacity 0.4s; }
-        .toast.show { opacity:1; }
+        .payment-option { display:block; width:100%; margin:1rem 0; padding:1rem; border:2px solid #cbd5e0; border-radius:8px; background:transparent; cursor:pointer; transition:0.3s; }
+        .payment-option:hover, .payment-option.selected { border-color:var(--primary); background:var(--primary); color:#fff; }
+        .payment-sim { margin-top:1rem; padding:1rem; border-radius:8px; text-align:left; display:none; }
+        .sim-step { margin:0.5rem 0; padding:0.5rem; background:#f7fafc; border-radius:4px; font-family:monospace; font-size:0.9rem; }
+        .spinner { border:4px solid #f3f3f3; border-top:4px solid var(--primary); border-radius:50%; width:20px; height:20px; animation:spin 1s linear infinite; margin:1rem auto; display:none; }
+        @keyframes spin { 0% { transform:rotate(0deg); } 100% { transform:rotate(360deg); } }
+        .success-msg { color:var(--success); font-weight:600; }
 
-        /* Mobile First Responsiveness */
-        @media (max-width: 768px) {
-            .hero h1 { font-size:2.3rem; }
-            .hero p { font-size:1.1rem; }
-            .nav-links { 
-                display:none; flex-direction:column; position:absolute; top:100%; left:0; width:100%; background:var(--primary); 
-                padding:1.5rem 0; text-align:center; box-shadow:0 6px 15px rgba(0,0,0,0.3); border-radius:0 0 12px 12px;
-            }
+        /* Toast */
+        .toast { position:fixed; bottom:80px; left:50%; transform:translateX(-50%); background:var(--success); color:#fff; padding:1rem 2rem; border-radius:8px; z-index:3000; display:none; }
+        .toast.show { display:block; animation:fadeInOut 3s; }
+        @keyframes fadeInOut { 0%,100% { opacity:0; } 10%,90% { opacity:1; } }
+
+        /* Cart Summary */
+        .cart-summary { background:#f0f4f8; padding:1rem; border-radius:8px; margin-top:1rem; font-size:0.9rem; }
+        .cart-item { display:flex; justify-content:space-between; padding:0.3rem 0; }
+
+        @media (max-width:768px) {
+            .nav-links { display:none; flex-direction:column; position:absolute; top:100%; left:0; width:100%; background:var(--primary); padding:1rem 0; }
             .nav-links.active { display:flex; }
-            .nav-links a { padding:1rem; font-size:1.15rem; }
             .mobile-menu { display:block; }
+            .hero h1 { font-size:2.2rem; }
             .grid { grid-template-columns:1fr; }
-            .service-item { flex-direction:column; text-align:center; gap:1rem; }
-            .service-item button { width:85%; margin:0.5rem auto 0; }
-            .checkin-tabs { flex-direction:column; border-radius:12px; }
-            .partner-categories { gap:0.7rem; }
-            .partner-category { width:100%; text-align:center; padding:1rem; }
-            header { min-height:90vh; }
-            .hero { padding-top:7rem; }
-            .btn { width:100%; max-width:280px; }
-            .hero > div { flex-direction:column; gap:1rem; }
-        }
-        @media (max-width: 480px) {
-            .hero h1 { font-size:2rem; }
-            .section-title { font-size:1.9rem; }
-            .key-code { font-size:1.9rem; letter-spacing:4px; }
-            .checkin-tab { padding:1rem; font-size:0.95rem; }
+            .service-item { flex-direction:column; text-align:center; }
+            .checkin-tabs { flex-direction: column; }
+            .partner-categories { flex-direction: column; align-items: center; }
+            .partner-category { width: 100%; text-align: center; }
         }
     </style>
 </head>
@@ -153,10 +178,8 @@
             <div class="hero" id="home">
                 <h1>Professional Stays in Maseru</h1>
                 <p>Fast self-check-in • High-speed Wi-Fi • Conference facilities • Partner overflow rooms</p>
-                <div style="display:flex; flex-wrap:wrap; gap:1rem; justify-content:center; margin-top:2rem;">
-                    <button class="btn" onclick="scrollToSection('#booking')">Book Now</button>
-                    <button class="btn btn-outline" onclick="scrollToSection('#checkin')">Self Check-in</button>
-                </div>
+                <button class="btn" onclick="scrollToSection('#booking')">Book Now</button>
+                <button class="btn btn-outline" style="margin-left:1rem;" onclick="scrollToSection('#checkin')">Self Check-in</button>
             </div>
         </div>
     </header>
@@ -164,82 +187,418 @@
     <!-- Check-in Section -->
     <section class="checkin-section" id="checkin">
         <div class="container checkin-container">
-            <h2 class="section-title" style="color:#fff;">Digital Check-in</h2>
+            <h2 class="section-title" style="color: #fff;">Digital Check-in</h2>
             <div class="checkin-tabs">
                 <div class="checkin-tab active" onclick="switchCheckinTab('new')">New Check-in</div>
                 <div class="checkin-tab" onclick="switchCheckinTab('status')">Check-in Status</div>
             </div>
+            
             <div class="checkin-content">
+                <!-- New Check-in Form -->
                 <div id="new-checkin" class="checkin-form">
-                    <h3 style="margin-bottom:1.5rem;text-align:center;">Check-in with Your Reservation</h3>
+                    <h3 style="margin-bottom: 1.5rem; text-align: center;">Check-in with Your Reservation</h3>
                     <div class="form-group">
                         <label for="reservationCode">Reservation Code</label>
-                        <input type="text" id="reservationCode" placeholder="e.g. MHK2025-1234">
+                        <input type="text" id="reservationCode" placeholder="Enter your reservation code">
                     </div>
                     <div class="form-group">
                         <label for="guestEmail">Email Address</label>
-                        <input type="email" id="guestEmail" placeholder="you@example.com">
+                        <input type="email" id="guestEmail" placeholder="Enter the email used for booking">
                     </div>
-                    <button class="btn" style="width:100%;background:var(--secondary);color:var(--primary);" onclick="startCheckin()">Start Check-in</button>
+                    <button class="btn" style="width: 100%; background: var(--secondary); color: var(--primary);" onclick="startCheckin()">Start Check-in</button>
                 </div>
-
-                <div id="checkin-status" class="checkin-status" style="display:none;">
-                    <h3 style="margin-bottom:1.5rem;">Your Check-in Status</h3>
+                
+                <!-- Check-in Status -->
+                <div id="checkin-status" class="checkin-status">
+                    <h3 style="margin-bottom: 1.5rem;">Your Check-in Status</h3>
                     <div class="status-step">
                         <div class="status-icon" id="step1-icon"><i class="fas fa-clipboard-check"></i></div>
-                        <div class="status-text"><strong>Reservation Verified</strong><p>Your booking details have been confirmed</p></div>
+                        <div class="status-text">
+                            <strong>Reservation Verified</strong>
+                            <p>Your booking details have been confirmed</p>
+                        </div>
                     </div>
                     <div class="status-step">
                         <div class="status-icon" id="step2-icon"><i class="fas fa-credit-card"></i></div>
-                        <div class="status-text"><strong>Payment Processed</strong><p>Your payment has been successfully completed</p></div>
+                        <div class="status-text">
+                            <strong>Payment Processed</strong>
+                            <p>Your payment has been successfully completed</p>
+                        </div>
                     </div>
                     <div class="status-step">
                         <div class="status-icon" id="step3-icon"><i class="fas fa-id-card"></i></div>
-                        <div class="status-text"><strong>ID Verification</strong><p>Please upload a photo of your ID for verification</p></div>
+                        <div class="status-text">
+                            <strong>ID Verification</strong>
+                            <p>Please upload a photo of your ID for verification</p>
+                        </div>
                     </div>
                     <div class="status-step">
                         <div class="status-icon" id="step4-icon"><i class="fas fa-key"></i></div>
-                        <div class="status-text"><strong>Digital Key Ready</strong><p>Your digital key will be available once check-in is complete</p></div>
+                        <div class="status-text">
+                            <strong>Digital Key Ready</strong>
+                            <p>Your digital key will be available once check-in is complete</p>
+                        </div>
                     </div>
-                    <div id="id-upload" style="display:none;margin-top:2rem;">
+                    <div id="id-upload" style="display: none; margin-top: 1.5rem;">
                         <h4>Upload ID Document</h4>
-                        <input type="file" id="idFile" accept="image/*" style="margin:1rem 0;">
-                        <button class="btn" style="background:var(--secondary);color:var(--primary);" onclick="uploadID()">Upload ID</button>
+                        <input type="file" id="idFile" accept="image/*" style="margin: 1rem 0;">
+                        <button class="btn" style="background: var(--secondary); color: var(--primary);" onclick="uploadID()">Upload ID</button>
                     </div>
-                    <button id="complete-checkin" class="btn" style="width:100%;margin-top:1.5rem;display:none;" onclick="completeCheckin()">Complete Check-in</button>
+                    <button id="complete-checkin" class="btn" style="width: 100%; margin-top: 1.5rem; display: none;" onclick="completeCheckin()">Complete Check-in</button>
                 </div>
-
-                <div id="digital-key" class="digital-key" style="display:none;">
-                    <h3>Your Digital Key</h3>
+                
+                <!-- Digital Key -->
+                <div id="digital-key" class="digital-key">
+                    <h3 style="margin-bottom: 1rem;">Your Digital Key</h3>
                     <p>Use this code to access your room</p>
                     <div class="key-code" id="key-code">#A7B2C9</div>
                     <p>Valid until: <span id="key-valid-until">12:00 PM tomorrow</span></p>
-                    <div class="key-instructions" style="text-align:left;margin-top:2rem;">
-                        <h4 style="margin:1.5rem 0 1rem;">How to use your digital key:</h4>
-                        <div style="display:flex;align-items:center;gap:0.8rem;margin-bottom:0.8rem;"><i class="fas fa-mobile-alt" style="color:var(--secondary);"></i> Show this code at the front desk</div>
-                        <div style="display:flex;align-items:center;gap:0.8rem;margin-bottom:0.8rem;"><i class="fas fa-door-open" style="color:var(--secondary);"></i> Enter the code on your room's keypad</div>
-                        <div style="display:flex;align-items:center;gap:0.8rem;"><i class="fas fa-wifi" style="color:var(--secondary);"></i> Connect to "Mohokare-Guest" Wi-Fi • Password: StaySecure2024</div>
+                    
+                    <div class="key-instructions">
+                        <h4 style="margin: 1.5rem 0 1rem;">How to use your digital key:</h4>
+                        <div class="key-instruction"><i class="fas fa-mobile-alt"></i> Show this code at the front desk</div>
+                        <div class="key-instruction"><i class="fas fa-door-open"></i> Enter the code on your room's keypad</div>
+                        <div class="key-instruction"><i class="fas fa-wifi"></i> Connect to "Mohokare-Guest" Wi-Fi with password: StaySecure2024</div>
                     </div>
-                    <button class="btn" style="background:var(--secondary);color:var(--primary);margin-top:2rem;" onclick="emailKey()">Email Key to Me</button>
+                    
+                    <button class="btn" style="background: var(--secondary); color: var(--primary); margin-top: 1.5rem;" onclick="emailKey()">Email Key to Me</button>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Services, Rooms, Partners, Booking, Off-Peak, Contact — all unchanged from your original (kept for brevity) -->
-    <!-- (They are fully included in the full code you already have — just keep them exactly as before) -->
+    <!-- Services -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">Clear Services & Pricing</h2>
+            <div class="card">
+                <div class="card-body">
+                    <div class="service-item">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Breakfast" class="service-img">
+                        <div>
+                            <strong>Executive Breakfast</strong> – M180<br>
+                            <small>Eggs, bacon, papa, fruit, coffee. 06:30–09:00</small>
+                        </div>
+                        <button class="btn" style="margin-left:auto; padding:0.5rem 1rem; font-size:0.9rem;" onclick="addToCart('Breakfast', 180)">Order</button>
+                    </div>
+                    <div class="service-item">
+                        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Coffee" class="service-img">
+                        <div>
+                            <strong>Espresso Bar</strong> – M50<br>
+                            <small>Cappuccino, flat white, local tea</small>
+                        </div>
+                        <button class="btn" style="margin-left:auto; padding:0.5rem 1rem; font-size:0.9rem;" onclick="addToCart('Espresso', 50)">Order</button>
+                    </div>
+                    <div class="service-item">
+                        <img src="https://images.unsplash.com/photo-1587574293340-e0011c4e8ecf?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Laundry" class="service-img">
+                        <div>
+                            <strong>Laundry Service</strong> – M120/kg<br>
+                            <small>Same-day return if before 10:00</small>
+                        </div>
+                        <button class="btn" style="margin-left:auto; padding:0.5rem 1rem; font-size:0.9rem;" onclick="addToCart('Laundry', 120)">Order</button>
+                    </div>
+                    <div class="service-item">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Conference" class="service-img">
+                        <div>
+                            <strong>Boardroom (Half Day)</strong> – M1,200<br>
+                            <small>12 seats, projector, Wi-Fi, tea</small>
+                        </div>
+                        <button class="btn" style="margin-left:auto; padding:0.5rem 1rem; font-size:0.9rem;" onclick="addToCart('Boardroom', 1200)">Book</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-    <!-- Paste the rest of your original sections here (Services → Contact) — they are 100% compatible -->
+    <!-- Rooms -->
+    <section id="rooms">
+        <div class="container">
+            <h2 class="section-title">Rooms & Partner Network</h2>
+            <div class="grid" style="grid-template-columns:repeat(auto-fit, minmax(300px,1fr));">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Executive Room">
+                    <div class="card-body">
+                        <h3 class="card-title">Executive Single</h3>
+                        <p>Queen bed, desk, en-suite, 100 Mbps Wi-Fi</p>
+                        <p><strong>M1,450 / night</strong></p>
+                        <button class="btn" style="width:100%; margin-top:1rem;" onclick="bookRoom('executive')">Book</button>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Partner Room">
+                    <div class="card-body">
+                        <h3 class="card-title">Mohokare Partner Room</h3>
+                        <p>Overflow via Blue Crane Guest House (5-min walk)</p>
+                        <p><strong>M1,300 / night</strong> • Same standards</p>
+                        <button class="btn" style="width:100%; margin-top:1rem;" onclick="bookRoom('partner')">Book Partner</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-    <!-- Payment Modal, Toast, Chat, Footer, and Full Script below -->
+    <!-- Partners Section -->
+    <section class="partners-section" id="partners">
+        <div class="container">
+            <h2 class="section-title">Our Trusted Partners</h2>
+            <p style="text-align: center; max-width: 700px; margin: 0 auto 2rem; color: var(--gray);">
+                We collaborate with leading businesses in Maseru to provide exceptional experiences for our guests
+            </p>
+            
+            <div class="partner-categories">
+                <div class="partner-category active" onclick="filterPartners('all')">All Partners</div>
+                <div class="partner-category" onclick="filterPartners('accommodation')">Accommodation</div>
+                <div class="partner-category" onclick="filterPartners('dining')">Dining</div>
+                <div class="partner-category" onclick="filterPartners('business')">Business Services</div>
+            </div>
+            
+            <div class="partner-cards">
+                <!-- Blue Crane Guest House -->
+                <div class="partner-card" data-category="accommodation">
+                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Blue Crane Guest House">
+                    <div class="partner-card-body">
+                        <h3 class="card-title">Blue Crane Guest House</h3>
+                        <p>Our primary overflow partner located just 5 minutes away. Same quality standards and seamless check-in.</p>
+                        <div class="partner-benefits">
+                            <div class="partner-benefit"><i class="fas fa-check-circle"></i> Same check-in process</div>
+                            <div class="partner-benefit"><i class="fas fa-check-circle"></i> Shared amenities access</div>
+                            <div class="partner-benefit"><i class="fas fa-check-circle"></i> Priority booking for Mohokare guests</div>
+                        </div>
+                        <div class="partner-contact">
+                            <p><strong>Contact:</strong> <a href="tel:+26612345678">+266 1234 5678</a></p>
+                            <p><strong>Distance:</strong> 5-minute walk</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Lesotho Sun Hotel -->
+                <div class="partner-card" data-category="accommodation">
+                    <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Lesotho Sun Hotel">
+                    <div class="partner-card-body">
+                        <h3 class="card-title">Avani Lesotho</h3>
+                        <p>Premium hotel partnership offering special rates for extended stays and corporate clients.</p>
+                        <div class="partner-benefits">
+                            <div class="partner-benefit"><i class="fas fa-check-circle"></i> 15% discount for Mohokare guests</div>
+                            <div class="partner-benefit"><i class="fas fa-check-circle"></i> Complimentary transfers</div>
+                            <div class="partner-benefit"><i class="fas fa-check-circle"></i> Shared loyalty program</div>
+                        </div>
+                        <div class="partner-contact">
+                            <p><strong>Contact:</strong> <a href="tel:+26622345678">+266 2234 5678</a></p>
+                            <p><strong>Distance:</strong> 10-minute drive</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- The Square Restaurant -->
+                <div class="partner-card" data-category="dining">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="The Square Restaurant">
+                    <div class="partner-card-body">
+                        <h3 class="card-title">The Square Restaurant</h3>
+                        <p>Upscale dining with local and international cuisine. Room service available for Mohokare guests.</p>
+                        <div class="partner-benefits">
+                            <div class="partner-benefit"><i class="fas fa-check-circle"></i> 10% discount on all meals</div>
+                            <div class="partner-benefit"><i class="fas fa-check-circle"></i> Direct room service</div>
+                            <div class="partner-benefit"><i class="fas fa-check-circle"></i> Priority reservations</div>
+                        </div>
+                        <div class="partner-contact">
+                            <p><strong>Contact:</strong> <a href="tel:+26632345678">+266 3234 5678</a></p>
+                            <p><strong>Distance:</strong> 7-minute walk</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Business Connect Center -->
+                <div class="partner-card" data-category="business">
+                    <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Business Connect Center">
+                    <div class="partner-card-body">
+                        <h3 class="card-title">Business Connect Center</h3>
+                        <p>Full-service business center offering printing, secretarial services, and meeting facilities.</p>
+                        <div class="partner-benefits">
+                            <div class="partner-benefit"><i class="fas fa-check-circle"></i> Free first hour of meeting room use</div>
+                            <div class="partner-benefit"><i class="fas fa-check-circle"></i> 25% discount on printing</div>
+                            <div class="partner-benefit"><i class="fas fa-check-circle"></i> Virtual office services</div>
+                        </div>
+                        <div class="partner-contact">
+                            <p><strong>Contact:</strong> <a href="tel:+26652345678">+266 5234 5678</a></p>
+                            <p><strong>Distance:</strong> Adjacent building</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
+    <!-- Booking Form -->
+    <section id="booking" style="background:#fff; padding:4rem 0;">
+        <div class="container">
+            <h2 class="section-title">Book Your Stay</h2>
+            <form class="booking-form" id="bookingForm">
+                <div class="grid" style="grid-template-columns:repeat(auto-fit, minmax(250px,1fr)); gap:1rem;">
+                    <div class="form-group">
+                        <label>Check-in</label>
+                        <input type="date" id="checkinDate" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Check-out</label>
+                        <input type="date" id="checkoutDate" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Guests</label>
+                        <select id="guests" required>
+                            <option value="1">1 Adult</option>
+                            <option value="2">2 Adults</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Room Type</label>
+                        <select id="roomType">
+                            <option value="executive" data-price="1450">Executive Single – M1,450/night</option>
+                            <option value="partner" data-price="1300">Partner Room – M1,300/night</option>
+                        </select>
+                    </div>
+                </div>
+                <button type="submit" class="btn" style="width:100%; margin-top:1rem;">Check Availability & Pre-Check-in</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Off-Peak Package -->
+    <section class="offpeak" id="offpeak">
+        <div class="container">
+            <h2 class="section-title">Work-from-Mohokare Package (Off-Peak)</h2>
+            <div class="grid" style="grid-template-columns:repeat(auto-fit, minmax(300px,1fr));">
+                <div class="package-card">
+                    <h3>3-Night Business Retreat</h3>
+                    <div class="package-price">M3,800</div>
+                    <p><strong>Includes:</strong></p>
+                    <ul style="text-align:left; margin:1rem 0; padding-left:1.5rem;">
+                        <li>Executive room</li>
+                        <li>Unlimited 100 Mbps Wi-Fi</li>
+                        <li>Half-day boardroom</li>
+                        <li>Daily breakfast + lunch</li>
+                        <li>Airport transfer</li>
+                    </ul>
+                    <button class="btn" onclick="bookOffPeak()">Book Package</button>
+                </div>
+            </div>
+            <p style="text-align:center; margin-top:2rem; color:var(--gray);">
+                Available June–August • Limited to 5 bookings/week
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Address</h3>
+                            <p>123 Kingsway Street<br>Maseru 100, Lesotho</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Phone</h3>
+                            <p>Front Desk: <a href="tel:+26622345678">+266 2234 5678</a><br>
+                            Reservations: <a href="tel:+26622345679">+266 2234 5679</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p>General: <a href="mailto:info@mohokare.co.ls">info@mohokare.co.ls</a><br>
+                            Bookings: <a href="mailto:reservations@mohokare.co.ls">reservations@mohokare.co.ls</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Operating Hours</h3>
+                            <p>Front Desk: 24/7<br>
+                            Check-in: From 2:00 PM<br>
+                            Check-out: Until 11:00 AM</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-concierge-bell"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Emergency Contact</h3>
+                            <p>After Hours: <a href="tel:+26672345678">+266 7234 5678</a><br>
+                            Manager: <a href="tel:+26682345678">+266 8234 5678</a></p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3 style="margin-bottom: 1.5rem;">Send Us a Message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="contactName">Full Name</label>
+                            <input type="text" id="contactName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail">Email Address</label>
+                            <input type="email" id="contactEmail" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactPhone">Phone Number</label>
+                            <input type="tel" id="contactPhone">
+                        </div>
+                        <div class="form-group">
+                            <label for="contactSubject">Subject</label>
+                            <select id="contactSubject" required>
+                                <option value="">Select a subject</option>
+                                <option value="booking">Booking Inquiry</option>
+                                <option value="general">General Information</option>
+                                <option value="partnership">Partnership Opportunity</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="complaint">Complaint</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactMessage">Message</label>
+                            <textarea id="contactMessage" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d55770.82144602933!2d27.453636949999997!3d-29.310224!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e8dca5c7c6c89c5%3A0x7b8426d8b5f5b0!2sMaseru%2C%20Lesotho!5e0!3m2!1sen!2sus!4v1641234567890!5m2!1sen!2sus" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Payment Modal -->
     <div id="paymentModal" class="payment-modal">
         <div class="modal-content">
-            <span class="close" onclick="closeModal()">×</span>
+            <span class="close" onclick="closeModal()">x</span>
             <h3>Secure Payment</h3>
             <div class="cart-summary" id="cartSummary"></div>
-            <p style="margin:1.5rem 0;font-size:1.3rem;"><strong>Total: <span id="totalAmount">M0</span></strong></p>
-            <div style="display:grid;gap:1rem;">
+            <p><strong>Total: <span id="totalAmount">M0</span></strong></p>
+            <div>
                 <button class="payment-option" data-method="mpesa" onclick="selectPayment('mpesa')">Pay with M-Pesa</button>
                 <button class="payment-option" data-method="ecocash" onclick="selectPayment('ecocash')">Pay with EcoCash</button>
             </div>
@@ -249,7 +608,7 @@
                 <div class="sim-step">Sending STK Push...</div>
                 <div id="mpesa-spinner" class="spinner"></div>
                 <div id="mpesa-result"></div>
-                <button id="confirmMpesa" class="btn" style="margin-top:1rem;display:none;" onclick="confirmPayment('mpesa')">Confirm PIN</button>
+                <button id="confirmMpesa" class="btn" style="margin-top:1rem; display:none;" onclick="confirmPayment('mpesa')">Confirm PIN</button>
             </div>
             <div id="ecocash-sim" class="payment-sim">
                 <h4>EcoCash Simulation</h4>
@@ -257,156 +616,319 @@
                 <div class="sim-step">Dial *151*2# → Buy Goods → Ref: MOH123</div>
                 <div id="ecocash-spinner" class="spinner"></div>
                 <div id="ecocash-result"></div>
-                <button id="confirmEcocash" class="btn" style="margin-top:1rem;display:none;" onclick="confirmPayment('ecocash')">Approve</button>
+                <button id="confirmEcocash" class="btn" style="margin-top:1rem; display:none;" onclick="confirmPayment('ecocash')">Approve</button>
             </div>
         </div>
     </div>
 
+    <!-- Toast -->
     <div id="toast" class="toast"></div>
 
-    <div class="chat-assistant" onclick="showToast('AI Assistant: How can I help you today?')">
+    <!-- Chat -->
+    <div class="chat-assistant" onclick="showToast('AI: How can I help?')">
         <i class="fas fa-headset"></i>
     </div>
 
     <footer>
         <div class="container">
-            <div class="logo" style="color:#fff;margin-bottom:1rem;">Mohokare <span style="color:var(--secondary);">Guest House</span></div>
-            <p style="max-width:700px;margin:auto auto 2rem;color:#cbd5e0;">Professional business accommodation in the heart of Maseru. Fast self-check-in, high-speed Wi-Fi, and premium amenities for the modern traveler.</p>
+            <div class="logo" style="color: #fff; margin-bottom: 1rem;">Mohokare <span style="color:var(--secondary);">Guest House</span></div>
+            <p style="max-width: 600px; margin: 0 auto 1.5rem; color: #cbd5e0;">
+                Professional business accommodation in the heart of Maseru. Fast self-check-in, high-speed Wi-Fi, and premium amenities for the modern traveler.
+            </p>
             <div class="footer-links">
-                <a href="#home">Home</a> <a href="#checkin">Check-in</a> <a href="#services">Services</a> <a href="#rooms">Rooms</a> <a href="#partners">Partners</a> <a href="#offpeak">Off-Peak</a> <a href="#contact">Contact</a>
+                <a href="#home">Home</a>
+                <a href="#checkin">Check-in</a>
+                <a href="#services">Services</a>
+                <a href="#rooms">Rooms</a>
+                <a href="#partners">Partners</a>
+                <a href="#offpeak">Off-Peak</a>
+                <a href="#contact">Contact</a>
             </div>
-            <p style="margin-top:2rem;color:#94a3b8;font-size:0.9rem;">© 2025 Mohokare Guest House. All rights reserved.</p>
+            <p style="margin-top: 2rem; color: #cbd5e0; font-size: 0.9rem;">
+                &copy; 2023 Mohokare Guest House. All rights reserved.
+            </p>
         </div>
     </footer>
 
     <script>
-        let cart = [], roomTotal = 0, checkinStatus = 0;
+        // Global Cart
+        let cart = [];
+        let roomTotal = 0;
+        let checkinStatus = 0; // 0: not started, 1: verified, 2: payment, 3: ID uploaded, 4: complete
+
+        // Mobile Menu
+        function toggleMenu() {
+            document.querySelector('.nav-links').classList.toggle('active');
+        }
+
+        // Smooth Scroll
+        function scrollToSection(id) {
+            document.querySelector(id).scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Date Setup
         const today = new Date().toISOString().split('T')[0];
-        document.getElementById('checkinDate').min = today;
-        document.getElementById('checkoutDate').min = today;
-        document.getElementById('checkinDate').onchange = () => document.getElementById('checkoutDate').min = document.getElementById('checkinDate').value;
+        const checkin = document.getElementById('checkinDate');
+        const checkout = document.getElementById('checkoutDate');
+        checkin.min = today;
+        checkout.min = today;
+        checkin.onchange = () => checkout.min = checkin.value;
 
-        function toggleMenu() { document.querySelector('.nav-links').classList.toggle('active'); }
-        function scrollToSection(id) { document.querySelector(id).scrollIntoView({ behavior: 'smooth' }); }
-
+        // Check-in Tab Switching
         function switchCheckinTab(tab) {
             document.querySelectorAll('.checkin-tab').forEach(t => t.classList.remove('active'));
-            document.querySelector(`.checkin-tab:nth-child(${tab==='new'?1:2})`).classList.add('active');
-            document.getElementById('new-checkin').style.display = tab==='new'?'block':'none';
-            document.getElementById('checkin-status').style.display = tab==='status'?'block':'none';
-            document.getElementById('digital-key').style.display = 'none';
-            if (tab === 'status') updateCheckinStatus();
+            document.querySelector(`.checkin-tab:nth-child(${tab === 'new' ? 1 : 2})`).classList.add('active');
+            
+            if (tab === 'new') {
+                document.getElementById('new-checkin').style.display = 'block';
+                document.getElementById('checkin-status').style.display = 'none';
+                document.getElementById('digital-key').style.display = 'none';
+            } else {
+                document.getElementById('new-checkin').style.display = 'none';
+                document.getElementById('checkin-status').style.display = 'block';
+                document.getElementById('digital-key').style.display = 'none';
+                updateCheckinStatus();
+            }
         }
 
+        // Start Check-in Process
         function startCheckin() {
-            const code = document.getElementById('reservationCode').value.trim();
-            const email = document.getElementById('guestEmail').value.trim();
-            if (!code || !email) return showToast('Please fill in both fields');
+            const code = document.getElementById('reservationCode').value;
+            const email = document.getElementById('guestEmail').value;
+            
+            if (!code || !email) {
+                showToast('Please enter both reservation code and email');
+                return;
+            }
+            
+            // Simulate API call to verify reservation
             showToast('Verifying reservation...');
-            setTimeout(() => { checkinStatus = 1; switchCheckinTab('status'); showToast('Reservation verified!'); }, 1500);
+            
+            setTimeout(() => {
+                checkinStatus = 1;
+                switchCheckinTab('status');
+                showToast('Reservation verified!');
+            }, 1500);
         }
 
+        // Update Check-in Status Display
         function updateCheckinStatus() {
-            document.querySelectorAll('.status-icon').forEach(i => i.classList.remove('completed','active'));
-            if (checkinStatus >= 1) { document.getElementById('step1-icon').classList.add('completed'); document.getElementById('step2-icon').classList.add('active'); }
-            if (checkinStatus >= 2) { document.getElementById('step2-icon').classList.replace('active','completed'); document.getElementById('step3-icon').classList.add('active'); document.getElementById('id-upload').style.display = 'block'; }
-            if (checkinStatus >= 3) { document.getElementById('step3-icon').classList.replace('active','completed'); document.getElementById('step4-icon').classList.add('active'); document.getElementById('complete-checkin').style.display = 'block'; document.getElementById('id-upload').style.display = 'none'; }
-            if (checkinStatus >= 4) { document.getElementById('step4-icon').classList.replace('active','completed'); document.getElementById('checkin-status').style.display = 'none'; document.getElementById('digital-key').style.display = 'block'; }
+            // Reset all steps
+            document.querySelectorAll('.status-icon').forEach(icon => {
+                icon.classList.remove('completed', 'active');
+            });
+            
+            // Show appropriate steps based on status
+            if (checkinStatus >= 1) {
+                document.getElementById('step1-icon').classList.add('completed');
+                document.getElementById('step2-icon').classList.add('active');
+            }
+            
+            if (checkinStatus >= 2) {
+                document.getElementById('step2-icon').classList.remove('active');
+                document.getElementById('step2-icon').classList.add('completed');
+                document.getElementById('step3-icon').classList.add('active');
+                document.getElementById('id-upload').style.display = 'block';
+            }
+            
+            if (checkinStatus >= 3) {
+                document.getElementById('step3-icon').classList.remove('active');
+                document.getElementById('step3-icon').classList.add('completed');
+                document.getElementById('step4-icon').classList.add('active');
+                document.getElementById('complete-checkin').style.display = 'block';
+                document.getElementById('id-upload').style.display = 'none';
+            }
+            
+            if (checkinStatus >= 4) {
+                document.getElementById('step4-icon').classList.remove('active');
+                document.getElementById('step4-icon').classList.add('completed');
+                document.getElementById('complete-checkin').style.display = 'none';
+                document.getElementById('checkin-status').style.display = 'none';
+                document.getElementById('digital-key').style.display = 'block';
+            }
         }
 
+        // Upload ID
         function uploadID() {
-            if (!document.getElementById('idFile').files.length) return showToast('Please select a file');
+            const fileInput = document.getElementById('idFile');
+            if (!fileInput.files.length) {
+                showToast('Please select an ID file to upload');
+                return;
+            }
+            
             showToast('Uploading ID...');
-            setTimeout(() => { checkinStatus = 3; updateCheckinStatus(); showToast('ID verified!'); }, 2000);
+            
+            // Simulate upload process
+            setTimeout(() => {
+                checkinStatus = 3;
+                updateCheckinStatus();
+                showToast('ID uploaded successfully!');
+            }, 2000);
         }
 
+        // Complete Check-in
         function completeCheckin() {
             showToast('Finalizing check-in...');
-            const code = '#' + Math.random().toString(16).substr(2,6).toUpperCase();
-            document.getElementById('key-code').textContent = code;
-            const tomorrow = new Date(); tomorrow.setDate(tomorrow.getDate()+1);
-            document.getElementById('key-valid-until').textContent = tomorrow.toLocaleDateString() + ' 12:00 PM';
-            setTimeout(() => { checkinStatus = 4; updateCheckinStatus(); showToast('Check-in complete! Welcome!'); }, 1500);
+            
+            // Generate random key code
+            const keyCode = '#' + Math.random().toString(16).substr(2, 6).toUpperCase();
+            document.getElementById('key-code').textContent = keyCode;
+            
+            // Set valid until time
+            const tomorrow = new Date();
+            tomorrow.setDate(tomorrow.getDate() + 1);
+            document.getElementById('key-valid-until').textContent = 
+                tomorrow.toLocaleDateString() + ' at 12:00 PM';
+            
+            setTimeout(() => {
+                checkinStatus = 4;
+                updateCheckinStatus();
+                showToast('Check-in complete! Your digital key is ready.');
+            }, 1500);
         }
 
-        function emailKey() { showToast('Digital key sent to your email!'); }
+        // Email Key
+        function emailKey() {
+            showToast('Digital key sent to your email!');
+        }
 
-        function filterPartners(cat) {
-            document.querySelectorAll('.partner-category').forEach(b => b.classList.remove('active'));
+        // Partner Filtering
+        function filterPartners(category) {
+            // Update active category button
+            document.querySelectorAll('.partner-category').forEach(btn => {
+                btn.classList.remove('active');
+            });
             event.target.classList.add('active');
-            document.querySelectorAll('.partner-card').forEach(c => c.style.display = (cat==='all' || c.dataset.category===cat) ? 'block' : 'none');
+            
+            // Show/hide partner cards based on category
+            document.querySelectorAll('.partner-card').forEach(card => {
+                if (category === 'all' || card.dataset.category === category) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
         }
 
-        function addToCart(item, price) { cart.push({item, price}); showToast(`${item} (M${price}) added to order`); }
-        function bookRoom(type) { document.getElementById('roomType').value = type; scrollToSection('#booking'); }
-        function bookOffPeak() {
-            const s = new Date(); s.setMonth(5); s.setDate(1);
-            const e = new Date(s); e.setDate(s.getDate()+3);
-            document.getElementById('checkinDate').value = s.toISOString().split('T')[0];
-            document.getElementById('checkoutDate').value = e.toISOString().split('T')[0];
-            document.getElementById('roomType').value = 'executive';
-            scrollToSection('#booking'); showToast('Off-peak package loaded!');
-        }
-
-        document.getElementById('bookingForm').onsubmit = e => {
+        // Contact Form Submission
+        document.getElementById('contactForm').onsubmit = function(e) {
             e.preventDefault();
-            const cin = new Date(document.getElementById('checkinDate').value);
-            const cout = new Date(document.getElementById('checkoutDate').value);
-            if (cout <= cin) return alert('Check-out must be after check-in');
+            
+            const name = document.getElementById('contactName').value;
+            const subject = document.getElementById('contactSubject').value;
+            
+            showToast(`Thank you ${name}! Your message has been sent.`);
+            
+            // Reset form
+            document.getElementById('contactForm').reset();
+        };
+
+        // Add to Cart
+        function addToCart(item, price) {
+            cart.push({ item, price });
+            showToast(`${item} (M${price}) added!`);
+        }
+
+        // Book Room
+        function bookRoom(type) {
+            document.getElementById('roomType').value = type;
+            scrollToSection('#booking');
+        }
+
+        // Off-Peak Package
+        function bookOffPeak() {
+            const start = new Date();
+            start.setMonth(5); // June
+            start.setDate(1);
+            const end = new Date(start);
+            end.setDate(start.getDate() + 3);
+
+            checkin.value = start.toISOString().split('T')[0];
+            checkout.value = end.toISOString().split('T')[0];
+            document.getElementById('roomType').value = 'executive';
+            scrollToSection('#booking');
+            showToast('Off-peak package pre-filled!');
+        }
+
+        // Booking Form
+        document.getElementById('bookingForm').onsubmit = (e) => {
+            e.preventDefault();
+            const cin = new Date(checkin.value);
+            const cout = new Date(checkout.value);
+            if (cout <= cin) return alert('Check-out must be after check-in.');
+
             const nights = Math.round((cout - cin) / 86400000);
             const price = document.getElementById('roomType').selectedOptions[0].dataset.price;
             roomTotal = nights * parseInt(price);
+
             updatePaymentModal();
             document.getElementById('paymentModal').style.display = 'block';
         };
 
+        // Update Modal with Room + Orders
         function updatePaymentModal() {
-            let total = roomTotal + cart.reduce((s,i)=>s+i.price,0);
-            let html = '<strong>Order Summary:</strong><br>';
-            if (roomTotal > 0) html += `<div class="cart-item"><span>Room × ${Math.round((new Date(document.getElementById('checkoutDate').value) - new Date(document.getElementById('checkinDate').value))/86400000)} nights</span><span>M${roomTotal}</span></div>`;
-            cart.forEach(i => html += `<div class="cart-item"><span>${i.item}</span><span>M${i.price}</span></div>`);
-            if (!roomTotal && cart.length===0) html += '<em>Nothing selected</em>';
-            document.getElementById('cartSummary').innerHTML = html;
+            let orderTotal = cart.reduce((sum, i) => sum + i.price, 0);
+            let total = roomTotal + orderTotal;
+
+            // Cart Summary
+            let summary = '<strong>Order Summary:</strong><br>';
+            if (roomTotal > 0) {
+                summary += `<div class="cart-item"><span>Room (${document.getElementById('roomType').selectedOptions[0].textContent.split('–')[0].trim()})</span><span>M${roomTotal}</span></div>`;
+            }
+            cart.forEach(c => {
+                summary += `<div class="cart-item"><span>${c.item}</span><span>M${c.price}</span></div>`;
+            });
+            if (cart.length === 0 && roomTotal === 0) summary = '<em>No items</em>';
+
+            document.getElementById('cartSummary').innerHTML = summary;
             document.getElementById('totalAmount').textContent = `M${total}`;
         }
 
-        function selectPayment(m) {
-            document.querySelectorAll('.payment-option').forEach(b=>b.classList.remove('selected'));
-            document.querySelector(`[data-method="${m}"]`).classList.add('selected');
-            document.querySelectorAll('.payment-sim').forEach(s=>s.style.display='none');
-            const sim = document.getElementById(m+'-sim'); sim.style.display='block';
-            document.getElementById(m+'-spinner').style.display='block';
+        // Payment Flow
+        function selectPayment(method) {
+            document.querySelectorAll('.payment-option').forEach(b => b.classList.remove('selected'));
+            document.querySelector(`[data-method="${method}"]`).classList.add('selected');
+            document.querySelectorAll('.payment-sim').forEach(s => s.style.display = 'none');
+            const sim = document.getElementById(method + '-sim');
+            sim.style.display = 'block';
+            document.getElementById(method + '-spinner').style.display = 'block';
             setTimeout(() => {
-                document.getElementById(m+'-spinner').style.display='none';
-                document.getElementById('confirm'+(m==='mpesa'?'Mpesa':'Ecocash')).style.display='inline-block';
+                document.getElementById(method + '-spinner').style.display = 'none';
+                document.getElementById('confirm' + (method === 'mpesa' ? 'Mpesa' : 'Ecocash')).style.display = 'inline-block';
             }, 2000);
         }
 
-        function confirmPayment(m) {
-            document.getElementById(m+'-result').innerHTML = '<div class="success-msg">Payment Successful!</div>';
-            document.getElementById('confirm'+(m==='mpesa'?'Mpesa':'Ecocash')).style.display='none';
-            if (roomTotal > 0) checkinStatus = 2;
+        function confirmPayment(method) {
+            document.getElementById(method + '-result').innerHTML = '<div class="success-msg">Payment Successful!</div>';
+            document.getElementById('confirm' + (method === 'mpesa' ? 'Mpesa' : 'Ecocash')).style.display = 'none';
+            
+            // Update check-in status if payment was for a room
+            if (roomTotal > 0) {
+                checkinStatus = 2;
+            }
+            
             setTimeout(() => {
-                closeModal(); cart = []; roomTotal = 0;
-                showToast('Booking confirmed! Confirmation email sent.');
-            }, 1800);
+                closeModal();
+                cart = [];
+                roomTotal = 0;
+                showToast('Booking Confirmed! Email sent.');
+            }, 1500);
         }
 
-        function closeModal() { document.getElementById('paymentModal').style.display = 'none'; }
-        window.onclick = e => { if (e.target.classList.contains('payment-modal')) closeModal(); };
-
-        function showToast(msg) {
-            const t = document.getElementById('toast');
-            t.textContent = msg;
-            t.classList.add('show');
-            setTimeout(() => t.classList.remove('show'), 3200);
+        function closeModal() {
+            document.getElementById('paymentModal').style.display = 'none';
         }
-
-        document.getElementById('contactForm').onsubmit = e => {
-            e.preventDefault();
-            showToast('Thank you! Your message has been sent.');
-            e.target.reset();
+        window.onclick = (e) => {
+            if (e.target.classList.contains('payment-modal')) closeModal();
         };
+
+        // Toast
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            toast.textContent = msg;
+            toast.classList.add('show');
+            setTimeout(() => toast.classList.remove('show'), 3000);
+        }
     </script>
 </body>
 </html>
